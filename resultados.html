@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultados - Mundo Matemático</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Encabezado y menú principal -->
+    <header class="encabezado">
+        <h2 class="logo">Mundo Matemático</h2>
+
+        <nav class="menu">
+            <a href="como_jugar.html">¿Cómo jugar?</a>
+            <a href="index.html">Inicio</a>
+            <a href="juegos.html">Juegos</a>
+            <a href="resultados.html">Resultados</a>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="pagina-resultados">
+
+        <section class="resultados">
+
+            <h1>¡Tu aventura matemática!</h1>
+
+            <p>
+                Aquí podrás consultar tus resultados
+                y descubrir cuánto has aprendido.
+            </p>
+
+            <!-- Espacio para mostrar resultados -->
+           <div class="contenedor-resultados">
+
+              <h2>Mis resultados</h2>
+              
+              <p id="nombreJugador"></p>
+
+              <p id="resultadoSumas">Sumas: 0 puntos</p>
+
+              <p id="resultadoRestas">Restas: 0 puntos</p>
+
+              <p id="resultadoMultiplicaciones">
+                     Multiplicaciones: 0 puntos
+              </p>
+
+              <p id="resultadoDivisiones">Divisiones: 0 puntos</p>
+
+              <h2 id="puntajeTotal">Puntaje total: 0 puntos</h2>
+
+           </div>
+
+            <a href="javascript:void(0)" onclick="verResultados()">Resultados</a>
+
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>Mundo Matemático - Aprende jugando</p>
+    </footer>
+
+    <script src="javascript.js"></script>
+
+</body>
+</html>

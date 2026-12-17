@@ -1,0 +1,546 @@
+/* =====================================
+   ESTILOS GENERALES DE MUNDO MATEMÁTICO
+===================================== */
+
+* { /* El asterisco selecciona todos los elementos HTML de las páginas del proyecto */
+    margin: 0; /* Elimina los espacios externos predeterminados para que los elementos comiencen sin márgenes adicionales */
+    padding: 0; /* Elimina los espacios internos predeterminados para controlar nosotros la separación de los elementos */
+    box-sizing: border-box; /* Hace que el ancho y la altura incluyan el contenido, el relleno y el borde, facilitando controlar el tamaño de los elementos */
+}
+
+body { /* Selecciona el cuerpo de las páginas, donde se encuentra todo el contenido visible */
+    font-family: Arial, sans-serif; /* Muestra los textos con letra Arial; si no está disponible, utiliza otra letra sans-serif */
+    color: white; /* Hace que los textos aparezcan de color blanco sobre los fondos oscuros del proyecto */
+    background-color: #020008; /* Establece el fondo negro con tono violeta oscuro que mantiene el estilo espacial */
+}
+
+
+/* =====================================
+   ENCABEZADO Y NAVEGACIÓN
+===================================== */
+
+.encabezado { /* Selecciona la franja superior del proyecto, donde aparecen el nombre y las opciones del menú */
+    display: flex; /* Coloca el nombre del proyecto y las opciones del menú en una misma fila */
+    justify-content: space-between; /* Separa el nombre del proyecto hacia la izquierda y el menú hacia la derecha */
+    align-items: center; /* Centra verticalmente el nombre y las opciones para que queden alineados en el encabezado */
+    padding: 20px 8%; /* Deja 20px de espacio arriba y abajo, y un espacio lateral del 8% para que el contenido no quede pegado a los bordes */
+    background-color: #020008; /* Pinta de oscuro el encabezado para conservar el fondo espacial */
+    border-bottom: 1px solid #7865ff; /* Dibuja una línea violeta de 1px debajo del encabezado para separarlo del contenido */
+}
+
+.logo { /* Selecciona el texto que identifica el nombre o logo de Mundo Matemático */
+    font-size: 26px; /* Muestra el nombre del proyecto con un tamaño de letra de 26px */
+    font-weight: bold; /* Hace que el nombre del proyecto aparezca en negrita para destacarlo */
+}
+
+.menu { /* Selecciona el conjunto de enlaces de navegación del encabezado */
+    display: flex; /* Coloca las opciones del menú una al lado de la otra */
+    gap: 30px; /* Deja 30px de separación entre cada opción del menú */
+}
+
+.menu a { /* Selecciona los enlaces individuales que aparecen dentro del menú */
+    color: white; /* Muestra las opciones del menú en color blanco */
+    text-decoration: none; /* Quita el subrayado predeterminado de los enlaces */
+    font-size: 16px; /* Establece el tamaño de letra de las opciones del menú en 16px */
+}
+
+.menu a:hover { /* Aplica estos estilos cuando el usuario coloca el cursor sobre una opción del menú */
+    color: #20d9c2; /* Cambia el texto de la opción a color turquesa al pasar el cursor */
+}
+
+/* =====================================
+   PORTADA PRINCIPAL
+===================================== */
+
+.portada { /* Selecciona la sección principal de bienvenida, donde aparecen el astronauta y el texto de presentación */
+    background-image: url("img/fondo.webp"); /* Coloca la imagen espacial como fondo de la portada */
+    background-size: cover; /* Ajusta la imagen para cubrir toda la portada, aunque una parte pueda quedar recortada */
+    background-position: center; /* Mantiene centrada la imagen espacial dentro de la portada */
+    background-repeat: no-repeat; /* Evita que la imagen de fondo se repita formando mosaicos */
+    min-height: 500px; /* Establece una altura mínima de 500px para dar espacio al astronauta y al texto sin alargar demasiado la portada */
+    padding: 50px 8%; /* Deja 50px de espacio arriba y abajo, y 8% a los lados para separar el contenido de los bordes */
+    display: grid; /* Organiza el astronauta y el texto de bienvenida mediante una cuadrícula */
+    grid-template-columns: 1fr 1fr; /* Divide la portada en dos columnas de igual tamaño: una para el astronauta y otra para el texto */
+    align-items: center; /* Centra verticalmente el astronauta y el recuadro de bienvenida dentro de la portada */
+    gap: 40px; /* Deja 40px de separación entre la columna del astronauta y la del texto */
+}
+
+/* Imagen del astronauta */
+
+.portada-imagen { /* Selecciona el espacio que contiene la imagen del astronauta en la portada */
+    text-align: center; /* Centra horizontalmente la imagen dentro de su espacio */
+}
+
+.portada-imagen img { /* Selecciona específicamente la imagen del astronauta */
+    width: 400px; /* Establece el ancho de la imagen del astronauta en 400px en pantallas grandes */
+    max-width: 100%; /* Evita que la imagen supere el ancho disponible de su espacio y se salga de la pantalla */
+    height: auto; /* Ajusta la altura automáticamente para conservar las proporciones originales de la imagen */
+
+    /* Movimiento flotante */
+    animation: flotar 3s ease-in-out infinite; /* Hace que el astronauta realice un movimiento vertical de flotación cada 3 segundos, de manera continua y suave */
+}
+
+/* Texto de bienvenida */
+
+.portada-contenido { /* Selecciona el recuadro que contiene el título y el texto de bienvenida de la página inicial */
+    text-align: center; /* Centra el título, el párrafo y el botón dentro del recuadro */
+    background-color: rgba(0, 0, 0, 0.65); /* Coloca un fondo negro semitransparente detrás del texto para que se lea mejor sobre la imagen espacial */
+    padding: 30px; /* Deja 30px de espacio entre el contenido y los bordes internos del recuadro */
+    border-radius: 15px; /* Redondea las esquinas del recuadro de bienvenida con un radio de 15px */
+    max-width: 650px; /* Evita que el recuadro de bienvenida supere los 650px de ancho */
+    justify-self: center; /* Centra el recuadro horizontalmente dentro de la columna que ocupa en la cuadrícula */
+}
+
+.portada-contenido h1 { /* Selecciona el título principal que aparece en el recuadro de bienvenida */
+    font-size: 32px; /* Muestra el título con un tamaño de letra de 32px para destacarlo */
+    margin-bottom: 15px; /* Deja 15px de separación debajo del título antes del siguiente texto */
+    color: #ffffff; /* Muestra el título en color blanco */
+}
+
+.portada-contenido p { /* Selecciona el párrafo que explica la aventura matemática en la portada */
+    font-size: 20px; /* Establece el tamaño del texto de bienvenida en 20px */
+    line-height: 1.5; /* Separa las líneas del párrafo para facilitar su lectura */
+    margin-bottom: 15px; /* Deja 15px de separación debajo del párrafo antes del siguiente elemento */
+    color: #f3f5f3; /* Muestra el párrafo en un tono blanco ligeramente grisáceo */
+}
+
+/* =====================================
+   FONDO ESPACIAL DE LA PÁGINA DE JUEGOS
+===================================== */
+
+.pagina-juegos { /* Selecciona el cuerpo o sección identificada como página de juegos */
+    background-image: url("img/fondo.webp"); /* Coloca la misma imagen espacial como fondo de la página donde se eligen los planetas */
+    background-size: cover; /* Ajusta la imagen para cubrir el área de la página de juegos */
+    background-position: center; /* Centra la imagen de fondo para mostrarla de forma equilibrada */
+    background-repeat: no-repeat; /* Evita que la imagen espacial se repita */
+}
+
+/* =====================================
+   ANIMACIÓN DEL ASTRONAUTA
+===================================== */
+
+@keyframes flotar { /* Define el movimiento llamado "flotar", que se utiliza en el astronauta y en las imágenes de los planetas */
+    0% { /* Indica la posición inicial de la animación */
+        transform: translateY(0); /* Mantiene la imagen en su posición vertical original */
+    }
+
+    50% { /* Indica lo que sucede cuando la animación llega a la mitad */
+        transform: translateY(-15px); /* Desplaza la imagen 15px hacia arriba para crear el efecto de flotación */
+    }
+
+    100% { /* Indica la posición al finalizar el recorrido de la animación */
+        transform: translateY(0); /* Devuelve la imagen a su posición vertical original para repetir el movimiento */
+    }
+}
+
+
+/* =====================================
+   BOTONES
+===================================== */
+
+.boton { /* Selecciona los botones que comparten el diseño general del proyecto, como los de comenzar, continuar y comprobar */
+    display: inline-block; /* Permite aplicar dimensiones y espacios al botón manteniéndolo dentro de la línea del contenido */
+    padding: 12px 22px; /* Deja 12px de espacio arriba y abajo, y 22px a los lados del texto del botón */
+    border: none; /* Quita el borde predeterminado del botón */
+    border-radius: 8px; /* Redondea las esquinas del botón con un radio de 8px */
+    background-color: #7865ff; /* Establece el fondo violeta de los botones para mantener los colores del proyecto */
+    color: white; /* Muestra el texto del botón en color blanco */
+    font-size: 16px; /* Establece el tamaño de letra del botón en 16px */
+    font-weight: bold; /* Hace que el texto del botón aparezca en negrita */
+    text-decoration: none; /* Quita el subrayado si el estilo también se aplica a un enlace utilizado como botón */
+    cursor: pointer; /* Cambia el cursor a una mano para indicar que el elemento se puede pulsar */
+}
+
+.boton:hover { /* Aplica un cambio visual cuando el usuario coloca el cursor sobre un botón */
+    background-color: #5744df; /* Oscurece el fondo violeta del botón al pasar el cursor para indicar que es interactivo */
+}
+
+
+/* =====================================
+   REGISTRO VISUAL DEL JUGADOR
+===================================== */
+
+.registro { /* Selecciona la sección general del registro del jugador */
+    padding: 45px 8%; /* Deja 45px de espacio arriba y abajo, y 8% a los lados de la sección de registro */
+    text-align: center; /* Centra el contenido del registro */
+}
+
+.registro h1 { /* Selecciona un título h1 que se encuentre dentro de la sección de registro */
+    margin-bottom: 12px; /* Deja 12px de separación debajo del título */
+}
+
+.registro p { /* Selecciona los párrafos que se encuentren dentro de la sección de registro */
+    margin-bottom: 18px; /* Deja 18px de separación debajo de cada párrafo */
+}
+
+.registro form { /* Selecciona el formulario que se encuentra dentro de la sección de registro */
+    margin-top: 20px; /* Deja 20px de espacio antes del formulario para separarlo del contenido anterior */
+}
+
+.registro label { /* Selecciona la etiqueta que indica qué dato debe escribir el jugador */
+    display: block; /* Hace que la etiqueta ocupe su propia línea dentro del formulario */
+    margin-bottom: 10px; /* Deja 10px de separación entre la etiqueta y el campo para escribir el nombre */
+}
+
+.registro input { /* Selecciona el campo donde el jugador escribe su nombre */
+    padding: 12px; /* Deja 12px de espacio interno para que el texto no quede pegado a los bordes del campo */
+    border: 1px solid #7865ff; /* Dibuja un borde violeta de 1px alrededor del campo de nombre */
+    border-radius: 8px; /* Redondea las esquinas del campo donde se escribe el nombre */
+    font-size: 16px; /* Establece el tamaño del texto que escribe el jugador en 16px */
+    margin-right: 8px; /* Deja 8px de separación a la derecha del campo respecto al elemento siguiente */
+}
+
+
+/* =====================================
+   SECCIÓN DE JUEGOS
+===================================== */
+
+.juegos { /* Selecciona la sección de la página donde se presenta la elección de las operaciones matemáticas */
+    padding: 45px 8%; /* Deja 45px de espacio arriba y abajo, y 8% a los lados para separar el contenido de los bordes */
+    text-align: center; /* Centra el título, la explicación y las tarjetas de los juegos */
+}
+
+.juegos h2 { /* Selecciona el título secundario que presenta la sección de juegos */
+    margin-bottom: 12px; /* Deja 12px de separación debajo del título */
+}
+
+.juegos > p { /* Selecciona únicamente los párrafos que están directamente dentro de la sección de juegos */
+    margin-bottom: 25px; /* Deja 25px de separación debajo del texto introductorio antes de las tarjetas */
+}
+
+
+/* Contenedor de las tarjetas */
+
+.contenedor-juegos { /* Selecciona el espacio que agrupa las cuatro tarjetas de los planetas y sus operaciones */
+    display: grid; /* Organiza las tarjetas utilizando una cuadrícula */
+    grid-template-columns: repeat(4, 1fr); /* Distribuye las cuatro tarjetas en cuatro columnas del mismo tamaño, una para cada operación */
+    gap: 20px; /* Deja 20px de separación entre las tarjetas para que no queden pegadas */
+    margin-top: 25px; /* Deja 25px de espacio entre el texto introductorio y la fila de tarjetas */
+}
+
+
+/* Diseño de cada tarjeta */
+
+.tarjeta-juego { /* Selecciona cada tarjeta individual que representa una operación matemática */
+    background-color: #20204a; /* Coloca un fondo violeta oscuro en las tarjetas para diferenciarlas del fondo espacial */
+    padding: 20px; /* Deja 20px de espacio interno entre el contenido de cada tarjeta y sus bordes */
+    border: 1px solid #7865ff; /* Dibuja un borde violeta de 1px alrededor de cada tarjeta */
+    border-radius: 12px; /* Redondea las esquinas de las tarjetas con un radio de 12px */
+    text-align: center; /* Centra la imagen del planeta, el título y la descripción dentro de cada tarjeta */
+}
+
+.tarjeta-juego img { /* Selecciona las imágenes de los planetas que aparecen dentro de las tarjetas */
+    width: 100%; /* Permite que la imagen utilice todo el ancho disponible de su espacio, respetando el límite establecido abajo */
+    max-width: 190px; /* Evita que la imagen del planeta supere los 190px de ancho */
+    height: 150px; /* Establece una altura de 150px para mantener un espacio uniforme para las imágenes */
+    object-fit: contain; /* Ajusta la imagen completa dentro del espacio sin deformarla ni recortar partes del planeta */
+    margin-bottom: 12px; /* Deja 12px de separación debajo de la imagen antes del título de la tarjeta */
+
+    /* Movimiento flotante de los planetas */
+    animation: flotar 3s ease-in-out infinite; /* Aplica a los planetas el movimiento de flotación definido anteriormente, durante 3 segundos y de forma continua */
+}
+
+.tarjeta-juego h3 { /* Selecciona el nombre de la operación que aparece en cada tarjeta, como Sumas o Restas */
+    margin-bottom: 8px; /* Deja 8px de separación debajo del título de cada tarjeta */
+    font-size: 20px; /* Muestra el nombre de la operación con un tamaño de letra de 20px */
+}
+
+.tarjeta-juego p { /* Selecciona la descripción que aparece debajo del nombre de cada operación */
+    margin-bottom: 5px; /* Deja 5px de separación debajo del párrafo de cada tarjeta */
+}
+
+.tarjeta-juego:hover { /* Aplica un cambio visual cuando el usuario coloca el cursor sobre una tarjeta de operación */
+    border-color: #20d9c2; /* Cambia el borde de la tarjeta a color turquesa para señalar que se puede seleccionar */
+}
+
+
+/* =====================================
+   PIE DE PÁGINA
+===================================== */
+
+footer { /* Selecciona el pie de página que aparece en la parte inferior del proyecto */
+    background-color: #020008; /* Mantiene el pie de página con el mismo fondo oscuro del encabezado */
+    color: white; /* Muestra en blanco los textos del pie de página */
+    text-align: center; /* Centra la información que aparece en el pie de página */
+    padding: 30px 20px; /* Deja 30px de espacio arriba y abajo, y 20px a los lados del contenido */
+    margin-top: 0; /* No agrega espacio externo adicional encima del pie de página */
+    border-top: 1px solid #7865ff; /* Dibuja una línea violeta de 1px en la parte superior para separar el pie del contenido anterior */
+}
+
+footer h3 { /* Selecciona el título que aparece dentro del pie de página */
+    font-size: 25px; /* Muestra el título del pie de página con un tamaño de letra de 25px */
+    margin-bottom: 15px; /* Deja 15px de separación debajo del título */
+}
+
+footer p,
+footer li { /* Selecciona los párrafos y los elementos de lista que aparecen en el pie de página */
+    font-size: 18px; /* Establece el tamaño de letra de la información del pie de página en 18px */
+    line-height: 1.5; /* Separa las líneas de texto para que la información sea más fácil de leer */
+}
+
+footer ul { /* Selecciona la lista de elementos que aparece dentro del pie de página */
+    list-style: none; /* Quita las viñetas que aparecen normalmente delante de los elementos de la lista */
+    padding: 0; /* Elimina el espacio interno predeterminado de la lista */
+    margin: 15px 0; /* Deja 15px de espacio arriba y abajo de la lista, y 0px a los lados */
+}
+
+footer li { /* Selecciona cada elemento individual de la lista del pie de página */
+    margin: 8px 0; /* Deja 8px de separación arriba y abajo de cada elemento, y 0px a los lados */
+}
+
+/* =====================================
+   DISEÑO ADAPTABLE PARA CELULARES
+===================================== */
+
+@media (max-width: 700px) { /* Activa estos cambios cuando la pantalla tiene un ancho máximo de 700px, como en celulares */
+
+    /* Encabezado */
+
+    .encabezado { /* Modifica la distribución del encabezado cuando se visualiza desde un celular */
+        flex-direction: column; /* Coloca el nombre del proyecto y el menú uno debajo del otro para que quepan en la pantalla */
+        gap: 15px; /* Deja 15px de separación entre el nombre del proyecto y el menú */
+    }
+
+    /* Menú */
+
+    .menu { /* Modifica la separación de las opciones del menú en pantallas pequeñas */
+        gap: 15px; /* Reduce a 15px el espacio entre las opciones para que el menú ocupe menos ancho */
+    }
+
+    /* Portada */
+
+    .portada { /* Cambia la distribución de la portada principal cuando se abre desde un celular */
+        grid-template-columns: 1fr; /* Cambia las dos columnas de escritorio por una sola columna */
+        min-height: 600px; /* Establece una altura mínima de 600px para acomodar el astronauta y el texto uno debajo del otro */
+        padding: 35px 5%; /* Deja 35px de espacio arriba y abajo, y 5% a los lados para aprovechar mejor el ancho del celular */
+        gap: 20px; /* Deja 20px de separación entre la imagen del astronauta y el recuadro de bienvenida */
+    }
+
+    .portada-imagen { /* Selecciona el espacio que contiene al astronauta en la portada del celular */
+        grid-row: 1; /* Coloca la imagen del astronauta en la primera fila de la portada */
+    }
+
+    .portada-contenido { /* Selecciona el recuadro con el título y el texto de bienvenida en el celular */
+        grid-row: 2; /* Coloca el texto de bienvenida en la segunda fila, debajo del astronauta */
+    }
+
+    .portada-imagen img { /* Ajusta el tamaño de la imagen del astronauta para pantallas pequeñas */
+        width: 230px; /* Reduce el ancho del astronauta a 230px para que se adapte mejor al celular */
+    }
+
+    .portada-contenido h1 { /* Ajusta el título de bienvenida para que no ocupe demasiado espacio en el celular */
+        font-size: 27px; /* Reduce el tamaño del título de 32px a 27px */
+    }
+
+    .portada-contenido p { /* Ajusta el párrafo de bienvenida para facilitar su lectura en pantallas pequeñas */
+        font-size: 17px; /* Reduce el tamaño del párrafo a 17px para que se acomode mejor al ancho del celular */
+    }
+
+    /* Registro */
+
+    .registro { /* Ajusta el espacio de la sección de registro en pantallas pequeñas */
+        padding: 35px 5%; /* Reduce el espacio interno para que el registro aproveche mejor el ancho del celular */
+    }
+
+    .registro input { /* Ajusta el campo de escritura del registro cuando se visualiza desde un celular */
+        width: 100%; /* Permite que el campo utilice todo el ancho disponible de su contenedor */
+        max-width: 320px; /* Evita que el campo supere los 320px de ancho */
+        margin: 5px 0 12px; /* Deja 5px arriba, 0px a los lados y 12px abajo del campo */
+    }
+
+    /* Tarjetas de juegos */
+
+    .contenedor-juegos { /* Cambia la distribución de las tarjetas de operaciones en el celular */
+        grid-template-columns: 1fr; /* Coloca las cuatro tarjetas en una sola columna, una debajo de otra */
+    }
+
+    .tarjeta-juego img { /* Ajusta el tamaño de las imágenes de los planetas en las tarjetas del celular */
+        width: 170px; /* Establece el ancho de cada imagen de planeta en 170px */
+        height: 130px; /* Reduce la altura de las imágenes a 130px para que las tarjetas ocupen menos espacio */
+    }
+
+    .juegos { /* Ajusta el espacio alrededor de la sección de juegos en el celular */
+        padding: 35px 5%; /* Deja 35px arriba y abajo, y 5% a los lados para adaptar la sección a la pantalla */
+    }
+
+    /* Pie de página */
+
+    footer h3 { /* Ajusta el título del pie de página para pantallas pequeñas */
+        font-size: 21px; /* Reduce el tamaño del título a 21px para que se acomode al celular */
+    }
+
+    footer p,
+    footer li { /* Ajusta los párrafos y elementos de lista del pie de página en el celular */
+        font-size: 16px; /* Reduce el tamaño de la información a 16px para facilitar su lectura en una pantalla pequeña */
+    }
+
+}
+
+/* REGISTRO DEL JUGADOR */
+
+#registro { /* Selecciona el formulario de registro por su identificador, donde el jugador escribe su nombre antes de comenzar */
+    width: 90%; /* Hace que el registro ocupe el 90% del ancho disponible de su contenedor */
+    max-width: 400px; /* Evita que el registro supere los 400px de ancho en pantallas grandes */
+    margin: 15px auto 0; /* Deja 15px arriba, centra horizontalmente el registro con auto y deja 0px abajo */
+    padding: 10px; /* Deja 10px de espacio interno entre el contenido del registro y sus bordes */
+    box-sizing: border-box; /* Incluye el espacio interno y los bordes dentro del ancho calculado del registro */
+    text-align: center; /* Centra el título, la explicación y el formulario de registro */
+}
+
+#registro h2 { /* Selecciona el título que invita al jugador a prepararse para la aventura */
+    font-size: 22px; /* Establece el tamaño del título del registro en 22px */
+    margin-bottom: 8px; /* Deja 8px de separación debajo del título */
+}
+
+#registro p { /* Selecciona el texto que indica al jugador que debe escribir su nombre */
+    font-size: 16px; /* Muestra la indicación con un tamaño de letra de 16px */
+    margin-bottom: 10px; /* Deja 10px de separación debajo de la indicación */
+}
+
+#registro form { /* Selecciona el formulario donde el jugador escribe su nombre y pulsa Continuar */
+    display: flex; /* Organiza los elementos del formulario mediante Flexbox */
+    flex-direction: column; /* Coloca la etiqueta, el campo de nombre y el botón uno debajo del otro */
+    align-items: center; /* Centra horizontalmente los elementos del formulario */
+    gap: 10px; /* Deja 10px de separación entre la etiqueta, el campo y el botón */
+}
+
+#registro label { /* Selecciona la pregunta que indica dónde debe escribir el jugador su nombre */
+    font-size: 16px; /* Establece el tamaño de la etiqueta en 16px */
+}
+
+#registro input { /* Selecciona el campo donde el jugador escribe su nombre */
+    width: 90%; /* Hace que el campo ocupe el 90% del ancho disponible dentro del registro */
+    max-width: 300px; /* Evita que el campo supere los 300px de ancho */
+    padding: 10px; /* Deja 10px de espacio interno para que el nombre no quede pegado a los bordes */
+    font-size: 16px; /* Establece el tamaño del texto que escribe el jugador en 16px */
+    border-radius: 8px; /* Redondea las esquinas del campo de nombre */
+    box-sizing: border-box; /* Incluye el espacio interno y los bordes dentro del ancho del campo */
+}
+
+#registro .boton { /* Selecciona el botón Continuar que se encuentra dentro del formulario de registro */
+    font-size: 16px; /* Establece el tamaño del texto del botón en 16px */
+    padding: 10px 22px; /* Deja 10px de espacio arriba y abajo, y 22px a los lados del texto */
+    cursor: pointer; /* Muestra una mano al colocar el cursor sobre el botón para indicar que se puede pulsar */
+}
+
+/* =====================================
+   PÁGINA DE RESULTADOS
+===================================== */
+
+.pagina-resultados { /* Selecciona el fondo y el espacio general de la página donde se muestran los puntajes del jugador */
+    background-color: #020008; /* Establece un fondo negro con tono violeta oscuro para mantener el estilo del proyecto */
+    min-height: 600px; /* Establece una altura mínima de 600px para dar espacio al contenido de los resultados */
+    padding: 50px 8%; /* Deja 50px de espacio arriba y abajo, y 8% a los lados para separar los resultados de los bordes */
+}
+
+.resultados { /* Selecciona la sección que contiene el título y la información de los resultados */
+    text-align: center; /* Centra el contenido de la página de resultados */
+}
+
+.resultados h1 { /* Selecciona el título principal de la página de resultados */
+    font-size: 32px; /* Muestra el título con un tamaño de letra de 32px */
+    margin-bottom: 15px; /* Deja 15px de separación debajo del título */
+}
+
+.resultados > p { /* Selecciona los párrafos que están directamente dentro de la sección de resultados */
+    font-size: 18px; /* Establece el tamaño del texto introductorio en 18px */
+    margin-bottom: 25px; /* Deja 25px de separación debajo del texto antes del contenido siguiente */
+}
+
+.contenedor-resultados { /* Selecciona la tarjeta que agrupa los puntajes y la información del jugador */
+    background-color: #20204a; /* Coloca un fondo violeta oscuro detrás de los resultados para destacarlos */
+    border: 1px solid #7865ff; /* Dibuja un borde violeta de 1px alrededor de la tarjeta de resultados */
+    border-radius: 12px; /* Redondea las esquinas de la tarjeta con un radio de 12px */
+    padding: 35px; /* Deja 35px de espacio interno entre la información y los bordes de la tarjeta */
+    max-width: 650px; /* Evita que la tarjeta de resultados supere los 650px de ancho */
+    margin: 30px auto; /* Deja 30px de espacio arriba y abajo, y centra horizontalmente la tarjeta */
+}
+
+.contenedor-resultados h2 { /* Selecciona el subtítulo que aparece dentro de la tarjeta de resultados */
+    margin-bottom: 20px; /* Deja 20px de separación debajo del subtítulo */
+}
+
+.contenedor-resultados p { /* Selecciona los párrafos que muestran la información y los puntajes del jugador */
+    font-size: 18px; /* Muestra la información de los resultados con un tamaño de letra de 18px */
+    line-height: 1.5; /* Separa las líneas de texto para que los puntajes y mensajes sean más fáciles de leer */
+    margin-bottom: 12px; /* Deja 12px de separación debajo de cada párrafo */
+}
+
+
+/* ZONA PARA RESOLVER LAS OPERACIONES */
+
+.pregunta { /* Selecciona el área donde aparecen las preguntas matemáticas cuando el jugador elige un planeta */
+    background-color: #000000; /* Coloca un fondo negro detrás de la operación para diferenciarla del resto de la página de juegos */
+    width: 100%; /* Hace que el área de preguntas ocupe todo el ancho disponible */
+    padding: 35px 20px; /* Deja 35px de espacio arriba y abajo, y 20px a los lados para que la operación no quede pegada a los bordes */
+    margin-top: 30px; /* Deja 30px de separación entre las tarjetas de los planetas y el área de preguntas */
+    text-align: center; /* Centra el título, la operación, el campo de respuesta y los mensajes */
+    box-sizing: border-box; /* Incluye el espacio interno y los bordes dentro del ancho total del área de preguntas */
+}
+
+.pregunta h2 { /* Selecciona el título que invita al jugador a resolver la operación */
+    font-size: 28px; /* Muestra el título de la pregunta con un tamaño de letra de 28px */
+    margin-bottom: 25px; /* Deja 25px de separación debajo del título antes de mostrar la operación */
+}
+
+.container-operacion { /* Selecciona el espacio donde aparecen los números, el signo matemático, el campo de respuesta y el botón Comprobar */
+    display: flex; /* Organiza los elementos de la operación mediante Flexbox */
+    justify-content: center; /* Centra horizontalmente todos los elementos de la operación */
+    align-items: center; /* Alinea verticalmente los números, el campo y el botón para que queden a la misma altura */
+    flex-wrap: wrap; /* Permite que los elementos pasen a otra línea si no caben en el ancho disponible, por ejemplo en un celular */
+    gap: 15px; /* Deja 15px de separación entre los números, el signo, el campo de respuesta y el botón */
+    font-size: 30px; /* Muestra los números y signos de la operación con un tamaño de letra de 30px */
+}
+
+.container-operacion input { /* Selecciona el campo donde el jugador escribe la respuesta de la operación matemática */
+    font-size: 20px; /* Establece el tamaño del número que escribe el jugador en 20px */
+    padding: 12px; /* Deja 12px de espacio interno para que el número no quede pegado a los bordes del campo */
+    width: 180px; /* Establece el ancho del campo de respuesta en 180px */
+}
+
+.container-operacion .boton { /* Selecciona el botón Comprobar respuesta que aparece junto a la operación */
+    font-size: 18px; /* Muestra el texto del botón con un tamaño de letra de 18px */
+    padding: 14px 25px; /* Deja 14px de espacio arriba y abajo, y 25px a los lados para dar tamaño al botón */
+}
+
+/* MENSAJE DE CORRECCIÓN de felicitaciones por la respuesta */
+
+#msj_correccion { /* Selecciona el espacio donde JavaScript muestra si la respuesta fue correcta o incorrecta y los mensajes de felicitación */
+    margin-top: 25px; /* Deja 25px de separación entre la operación y el mensaje de corrección */
+    font-size: 22px; /* Muestra los mensajes de corrección con un tamaño de letra de 22px para que sean visibles */
+    font-weight: bold; /* Hace que los mensajes aparezcan en negrita para destacarlos */
+    text-align: center; /* Centra los mensajes debajo de la operación */
+    line-height: 1.5; /* Separa las líneas de los mensajes para facilitar su lectura */
+}
+
+
+/* Página de instrucciones: ¿Cómo jugar? */
+.como-jugar {
+    width: 90%;
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: white;
+    color: #222;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.como-jugar h1 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.como-jugar h2 {
+    font-size: 22px;
+    margin-top: 20px;
+    margin-bottom: 8px;
+    color: #00e5ff;
+}
+
+.como-jugar p {
+    font-size: 17px;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+

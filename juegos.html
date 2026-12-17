@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juegos - Mundo Matemático</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Encabezado y menú principal -->
+    <header class="encabezado">
+        <h2 class="logo">Mundo Matemático</h2>
+
+        <nav class="menu">
+            <a href="como_jugar.html">¿Cómo jugar?</a>
+            <a href="index.html">Inicio</a>
+            <a href="javascript:void(0)" onclick="volverAJuegos()">Juegos</a>
+            <a href="javascript:void(0)" onclick="verResultados()">Resultados</a> <!--hace que el texto «Resultados» del menú funcione como un enlace que ejecuta una función de JavaScript.-->
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="pagina-juegos">
+
+        
+        <!-- Selección visual de operaciones -->
+        <section class="juegos" id="juegos">
+
+            <h2>¡Elige tu planeta matemático!</h2>
+
+            <p>Selecciona la operación que quieres practicar.</p>
+            
+        <div class="contenedor-juegos">
+
+            <div class="tarjeta-juego" onclick="btnSumar()">
+               <img src="img/planeta_sumas.png"
+                    alt="Planeta de las sumas">
+               <h3>Sumas</h3>
+               <p>¡Vamos a sumar!</p>
+            </div>
+
+            <div class="tarjeta-juego" onclick="btnResta()">
+               <img src="img/planeta_restas.png"
+                    alt="Planeta de las restas">
+               <h3>Restas</h3>
+               <p>¡Vamos a restar!</p>
+            </div>
+
+            <div class="tarjeta-juego" onclick="btnProducto()">
+               <img src="img/planeta_multiplicaciones.png"
+                    alt="Planeta de las multiplicaciones">
+               <h3>Multiplicaciones</h3>
+               <p>¡A multiplicar!</p>
+            </div>
+
+            <div class="tarjeta-juego" onclick="btnDivision()">
+               <img src="img/planeta_divisiones.png"
+                    alt="Planeta de las divisiones">
+               <h3>Divisiones</h3>
+               <p>¡Vamos a dividir!</p>
+            </div>
+
+        </div>
+
+           
+        <div class="pregunta" id="zonaPregunta" style="display: none;">
+
+           <h2 id="tituloPregunta">¡Resuelve la operación!</h2>
+
+           <section class="container-operacion" id="zonaOperacion">
+
+            <span id="num1"></span>
+
+            <span id="operacion"></span>
+
+            <span id="num2"></span>
+
+            <span> = </span>
+
+            <input type="number" id="respuesta_usuario"
+               placeholder="Escribe tu respuesta">
+
+            <button type="button" class="boton" id="botonComprobar"
+                    onclick="corregir()">
+                    Comprobar respuesta
+            </button>
+
+        </section>
+
+    <section id="msj_correccion"></section>
+
+        </div>
+
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>Mundo Matemático - Aprende jugando</p>
+    </footer>
+
+    <script src="javascript.js"></script>
+
+</body>
+</html>

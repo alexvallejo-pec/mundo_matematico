@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo Matemático</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Encabezado y menú principal -->
+    <header class="encabezado">
+        <h2 class="logo">Mundo Matemático</h2>
+
+        <nav class="menu">
+            <a href="como_jugar.html">¿Cómo jugar?</a>
+            <a href="index.html">Inicio</a>
+            <a href="juegos.html">Juegos</a>
+            <a href="resultados.html">Resultados</a>
+            
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+
+        <!-- Portada principal -->
+        <section class="portada" id="inicio">
+
+            <!-- Imagen del astronauta -->
+            <div class="portada-imagen">
+                <img src="img/astronauta.webp"
+                     alt="Astronauta de Mundo Matemático">
+            </div>
+
+            <!-- Texto de bienvenida -->
+            <div class="portada-contenido">
+
+                <h1>¡Bienvenidos a Mundo Matemático!</h1>
+
+                <p>
+                    ¡Hola, pequeño explorador!
+                    Acompaña a nuestro astronauta en un viaje por el universo
+                    y descubre lo divertido que pueden ser los números.
+                </p>
+
+                <!-- Botón para mostrar el registro -->
+                <button type="button" class="boton" id="botonComenzar"
+                        onclick="mostrarRegistro()">
+                        Comenzar aventura
+                </button>
+
+                <!-- Registro del jugador -->
+                <div id="registro" style="display: none;">
+
+                    <h2>¡Prepárate para la aventura!</h2>
+
+                    <p>Antes de comenzar, escribe tu nombre.</p>
+
+                    <form action="juegos.html" method="get"> <!--Formulario para recoger y enviar el nombre del jugador -->
+
+                        <label for="nombre">¿Cómo te llamas?</label> <!-- boton para digitar el nombre del jugador-->
+
+                        <input type="text" id="nombre" name="nombre"   
+                               placeholder="Escribe tu nombre" required> <!--obliga a completar el campo del formulario antes de enviarlo -->
+
+                        <button type="submit" class="boton"> <!-- Botón para enviar el nombre y continuar al juego -->
+                            Continuar
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+
+        <h3>¿Qué encontrarás en esta aventura?</h3>
+
+        <p>
+            Explorarás cuatro desafíos matemáticos:
+            <br>
+            <span>¡Cada planeta tiene una nueva aventura para ti!</span>
+        </p>
+
+        <ul>
+            <li>Sumas y restas.</li>
+            <li>Multiplicaciones.</li>
+            <li>Divisiones.</li>
+        </ul>
+
+        <p>Mundo Matemático - ¡Aprende jugando!</p>
+
+    </footer>
+
+    <script src="javascript.js"></script>
+
+</body>
+</html>
+
