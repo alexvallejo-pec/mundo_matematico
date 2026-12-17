@@ -96,6 +96,7 @@ function mostrarPreguntaSuma() {
     document.getElementById("tituloPregunta").style.display = "block";
 
     zonaPregunta.style.display = "block";
+    zonaPregunta.scrollIntoView();
 
     
 
@@ -172,6 +173,7 @@ function mostrarPreguntaResta() {
     document.getElementById("tituloPregunta").style.display = "block";
 
     zonaPregunta.style.display = "block";
+    zonaPregunta.scrollIntoView();
 
 }
 
@@ -238,6 +240,7 @@ function mostrarPreguntaMultiplicacion() {
     document.getElementById("tituloPregunta").style.display = "block";
 
     zonaPregunta.style.display = "block";
+    zonaPregunta.scrollIntoView();
 
 }
 
@@ -306,6 +309,7 @@ function mostrarPreguntaDivision() {
     document.getElementById("tituloPregunta").style.display = "block";
 
     zonaPregunta.style.display = "block";
+    zonaPregunta.scrollIntoView();
 
 }
 
