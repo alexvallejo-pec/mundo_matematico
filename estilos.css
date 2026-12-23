@@ -374,6 +374,8 @@ footer li { /* Selecciona cada elemento individual de la lista del pie de págin
         font-size: 16px; /* Reduce el tamaño de la información a 16px para facilitar su lectura en una pantalla pequeña */
     }
 
+
+
 }
 
 /* REGISTRO DEL JUGADOR */
@@ -383,7 +385,6 @@ footer li { /* Selecciona cada elemento individual de la lista del pie de págin
     max-width: 400px; /* Evita que el registro supere los 400px de ancho en pantallas grandes */
     margin: 15px auto 0; /* Deja 15px arriba, centra horizontalmente el registro con auto y deja 0px abajo */
     padding: 10px; /* Deja 10px de espacio interno entre el contenido del registro y sus bordes */
-    box-sizing: border-box; /* Incluye el espacio interno y los bordes dentro del ancho calculado del registro */
     text-align: center; /* Centra el título, la explicación y el formulario de registro */
 }
 
@@ -414,7 +415,6 @@ footer li { /* Selecciona cada elemento individual de la lista del pie de págin
     padding: 10px; /* Deja 10px de espacio interno para que el nombre no quede pegado a los bordes */
     font-size: 16px; /* Establece el tamaño del texto que escribe el jugador en 16px */
     border-radius: 8px; /* Redondea las esquinas del campo de nombre */
-    box-sizing: border-box; /* Incluye el espacio interno y los bordes dentro del ancho del campo */
 }
 
 #registro .boton { /* Selecciona el botón Continuar que se encuentra dentro del formulario de registro */
@@ -474,6 +474,7 @@ footer li { /* Selecciona cada elemento individual de la lista del pie de págin
     width: 100%; /* Hace que el área de preguntas ocupe todo el ancho disponible */
     padding: 35px 20px; /* Deja 35px de espacio arriba y abajo, y 20px a los lados para que la operación no quede pegada a los bordes */
     margin-top: 30px; /* Deja 30px de separación entre las tarjetas de los planetas y el área de preguntas */
+    scroll-margin-top: 16px; /* Deja un pequeño margen cuando el celular se desplaza hasta las preguntas */
     text-align: center; /* Centra el título, la operación, el campo de respuesta y los mensajes */
     box-sizing: border-box; /* Incluye el espacio interno y los bordes dentro del ancho total del área de preguntas */
 }
@@ -527,7 +528,7 @@ footer li { /* Selecciona cada elemento individual de la lista del pie de págin
 }
 
 .como-jugar h1 {
-    font-size: 30px;
+    font-size: 22px;
     margin-bottom: 15px;
 }
 
@@ -544,3 +545,355 @@ footer li { /* Selecciona cada elemento individual de la lista del pie de págin
     margin-bottom: 12px;
 }
 
+/* Eliminar las viñetas únicamente en las listas de la página Cómo jugar */
+.como-jugar ul,
+.lista-sin-vinetas {
+    list-style: none;
+    padding-left: 0;
+}
+
+/* =====================================
+   VERSION 2: SELECTOR DE DIFICULTAD
+   Se agregan estos estilos sin reemplazar
+   las reglas originales del proyecto.
+===================================== */
+.selector-dificultad {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin: 25px auto;
+    color: white;
+    font-size: 17px;
+}
+
+.selector-dificultad select {
+    max-width: 100%;
+    padding: 11px 14px;
+    border: 2px solid #7865ff;
+    border-radius: 9px;
+    background-color: white;
+    color: #222;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#consultaResultado {
+    margin-top: 22px;
+    text-align: center;
+}
+
+#consultaResultado .boton {
+    display: inline-block;
+    text-decoration: none;
+}
+
+#botonComprobar:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+    .selector-dificultad {
+        flex-direction: column;
+        padding: 0 15px;
+    }
+
+    .selector-dificultad select {
+        width: 100%;
+    }
+}
+
+/* =====================================
+   OPCIONES DE RESPUESTA DEL NIVEL DIFÍCIL
+===================================== */
+
+/* Selecciona el contenedor que agrupa las cuatro opciones de respuesta */
+#opcionesRespuesta {
+    display: flex; /* Organiza los cuatro botones mediante Flexbox */
+    justify-content: center; /* Centra horizontalmente los botones */
+    align-items: center; /* Alinea verticalmente los botones */
+    flex-wrap: wrap; /* Permite que los botones pasen a otra línea si no caben */
+    gap: 15px; /* Deja 15px de separación entre cada opción */
+    width: 100%; /* Hace que el contenedor ocupe todo el ancho disponible */
+    margin-top: 20px; /* Deja espacio entre la operación y las opciones */
+}
+
+/* Selecciona cada uno de los cuatro botones de respuesta */
+#opcionesRespuesta .boton {
+    min-width: 120px; /* Establece un ancho mínimo para que los botones sean fáciles de pulsar */
+    padding: 15px 25px; /* Aumenta el espacio interno de los botones */
+    font-size: 20px; /* Hace que los números de las respuestas sean fáciles de leer */
+    cursor: pointer; /* Cambia el cursor para indicar que los botones se pueden seleccionar */
+}
+
+/* Cambia el aspecto de las opciones cuando el jugador pasa el cursor sobre ellas */
+#opcionesRespuesta .boton:hover {
+    transform: scale(1.05); /* Aumenta ligeramente el tamaño del botón al pasar el cursor */
+}
+
+/* =====================================
+   PÁGINA CONTÁCTENOS
+   Diseño visual sin captura ni envío de datos.
+===================================== */
+
+.pagina-contactenos {
+    width: 100%;
+    min-width: 0;
+    min-height: 75vh;
+    padding: 35px 5%;
+    background-image: linear-gradient(rgba(2, 0, 8, 0.78), rgba(2, 0, 8, 0.88)), url("img/fondo.webp");
+    background-size: cover;
+    background-position: center;
+    overflow-x: clip;
+}
+
+.contactenos-portada {
+    display: grid;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+    align-items: center;
+    gap: 14px;
+    width: 100%;
+    max-width: 790px;
+    min-width: 0;
+    margin: 0 auto 14px;
+    padding: 12px;
+    background-color: rgba(21, 29, 51, 0.82);
+    border: 1px solid rgba(120, 101, 255, 0.65);
+    border-radius: 18px;
+}
+
+.contactenos-texto {
+    min-width: 0;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.contactenos-texto h1 {
+    margin-bottom: 9px;
+    color: #ffffff;
+    font-size: 25px;
+}
+
+.contactenos-texto p {
+    margin: 6px 0;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.contactenos-imagen {
+    min-width: 0;
+    text-align: center;
+}
+
+.contactenos-imagen img {
+    display: block;
+    width: 170px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+}
+
+.contactenos-contenido {
+    width: 100%;
+    max-width: 510px;
+    min-width: 0;
+    margin: 0 auto;
+    padding: 12px;
+    background-color: rgba(21, 29, 51, 0.94);
+    border: 1px solid rgba(120, 101, 255, 0.65);
+    border-radius: 18px;
+    text-align: center;
+}
+
+.contactenos-contenido h2 {
+    margin-bottom: 8px;
+    color: #20d9c2;
+    font-size: 20px;
+}
+
+.contactenos-intro {
+    margin-bottom: 9px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.formulario-contacto-visual {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    width: 100%;
+    min-width: 0;
+    text-align: left;
+}
+
+.campo-contacto {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    width: 100%;
+    min-width: 0;
+}
+
+.campo-contacto label {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* Campos habilitados para escribir; el formulario solo valida visualmente */
+.campo-contacto input,
+.campo-contacto textarea {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 8px 10px;
+    border: 1px solid #7865ff;
+    border-radius: 9px;
+    background-color: #ffffff;
+    color: #333333;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    box-sizing: border-box;
+    cursor: text;
+}
+
+.campo-contacto textarea {
+    min-height: 82px;
+    resize: vertical;
+}
+
+.campo-contacto input:focus,
+.campo-contacto textarea:focus {
+    outline: 3px solid rgba(32, 217, 194, 0.35);
+    border-color: #20d9c2;
+}
+
+.boton-contacto {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    cursor: pointer;
+    border: none;
+}
+
+.boton-contacto:hover {
+    filter: brightness(1.1);
+    transform: translateY(-1px);
+}
+
+.estado-contacto {
+    min-height: 20px;
+    margin: 5px 0;
+    font-size: 13px;
+    line-height: 1.5;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+.estado-contacto-error {
+    color: #ffb4b4;
+}
+
+.estado-contacto-exito {
+    padding: 12px;
+    color: #d8fff5;
+    background-color: rgba(32, 217, 194, 0.14);
+    border: 1px solid #20d9c2;
+    border-radius: 9px;
+}
+
+.aviso-contacto {
+    color: #c5cbe0;
+    font-size: 13px;
+    line-height: 1.4;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+/* Ajustes exclusivos del encabezado de Contáctenos en anchos intermedios */
+body:has(.pagina-contactenos) .encabezado {
+    flex-wrap: wrap;
+    column-gap: 20px;
+    row-gap: 8px;
+}
+
+body:has(.pagina-contactenos) .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px 20px;
+}
+
+/* Tabletas y pantallas medianas */
+@media (max-width: 900px) {
+    .contactenos-portada {
+        grid-template-columns: minmax(0, 1fr) minmax(150px, 0.55fr);
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .contactenos-texto h1 {
+        font-size: 27px;
+    }
+
+    .contactenos-imagen img {
+        width: 155px;
+    }
+}
+
+/* Celulares */
+@media (max-width: 700px) {
+    .pagina-contactenos {
+        padding: 18px 10px;
+    }
+
+    .contactenos-portada {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 8px;
+        padding: 11px 10px;
+        margin-bottom: 14px;
+    }
+
+    .contactenos-texto h1 {
+        font-size: 21px;
+    }
+
+    .contactenos-texto p {
+        font-size: 13px;
+    }
+
+    .contactenos-imagen img {
+        width: 125px;
+    }
+
+    .contactenos-contenido {
+        max-width: 100%;
+        padding: 13px 10px;
+    }
+
+    .contactenos-contenido h2 {
+        font-size: 19px;
+    }
+
+    .formulario-contacto-visual {
+        gap: 8px;
+    }
+
+    .campo-contacto input,
+    .campo-contacto textarea {
+        font-size: 16px;
+    }
+
+    body:has(.pagina-contactenos) .encabezado {
+        flex-direction: column;
+        align-items: center;
+        padding: 16px 12px;
+    }
+
+    body:has(.pagina-contactenos) .menu {
+        width: 100%;
+        gap: 10px 14px;
+    }
+}
