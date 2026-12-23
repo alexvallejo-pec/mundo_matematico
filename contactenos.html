@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctenos - Mundo Matemático</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <!-- Encabezado y menú principal -->
+    <header class="encabezado">
+        <h2 class="logo">Mundo Matemático</h2>
+
+        <nav class="menu">
+            <a href="como_jugar.html">¿Cómo jugar?</a>
+            <a href="index.html">Inicio</a>
+            <a href="juegos.html">Juegos</a>
+            <a href="resultados.html">Resultados</a>
+            <a href="contactenos.html">Contáctenos</a>
+        </nav>
+    </header>
+
+    <!-- Página informativa de contacto: no recopila ni envía datos -->
+    <main class="pagina-contactenos">
+        <section class="contactenos-portada">
+            <div class="contactenos-texto">
+                <h1>¡Estamos en contacto!</h1>
+                <p>Gracias por visitar Mundo Matemático.</p>
+                <p>Este espacio está diseñado para presentarte una sección de contacto dentro de nuestra aventura matemática.</p>
+            </div>
+            <div class="contactenos-imagen">
+                <img src="img/astronauta.webp" alt="Astronauta de Mundo Matemático">
+            </div>
+        </section>
+
+        <section class="contactenos-contenido">
+            <h2>Contáctenos</h2>
+            <p class="contactenos-intro">¿Tienes alguna pregunta o comentario?.</p>
+
+            <!-- Formulario interactivo de demostración: valida, pero no envía ni almacena datos -->
+            <form class="formulario-contacto-visual" id="formularioContacto" aria-label="Formulario de contacto de demostración">
+                <div class="campo-contacto">
+                    <label for="contacto-nombre">Nombre</label>
+                    <input type="text" id="contacto-nombre" name="nombre"
+                        placeholder="Escribe tu nombre" autocomplete="off" required>
+                </div>
+
+                <div class="campo-contacto">
+                    <label for="contacto-correo">Correo electrónico</label>
+                    <input type="email" id="contacto-correo" name="correo"
+                        placeholder="ejemplo@correo.com" autocomplete="off" required>
+                </div>
+
+                <div class="campo-contacto">
+                    <label for="contacto-mensaje">Mensaje</label>
+                    <textarea id="contacto-mensaje" name="mensaje" rows="5"
+                        placeholder="Escribe tu mensaje" required></textarea>
+                </div>
+
+                <button type="submit" class="boton boton-contacto">Enviar mensaje</button>
+
+                <p id="estadoContacto" class="estado-contacto" role="status" aria-live="polite"></p>
+                <p class="aviso-contacto">Formulario demostrativo: los datos solo se utilizan para validar los campos en esta página. No se envían ni se guardan.</p>
+            </form>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>Mundo Matemático - Aprende jugando</p>
+    </footer>
+
+    <script src="javascript.js"></script>
+</body>
+</html>
